@@ -1,6 +1,6 @@
 cask "mochinotch" do
-  version "1.0.0"
-  sha256 "b35a5ab180e69c0a5ef8b4bcd0f979544a7ffe90b072b313adf4e6d04cd3ec2f"
+  version "1.0.1"
+  sha256 "f66193d49a3bbf72d3cc5a45691451673e926289e57e507d356f5a6e3be55ccc"
 
   url "https://github.com/sleeeppy/mochinotch/releases/download/v#{version}/Mochinotch-#{version}.dmg"
   name "Mochinotch"
