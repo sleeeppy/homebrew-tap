@@ -1,6 +1,6 @@
 cask "mochinotch" do
-  version "1.1.3"
-  sha256 "252920af8e319e2534cb0527292c57893fb4792f7cb6b141c602b8185a112dc6"
+  version "1.2.0"
+  sha256 "084a3ddf4e2c9edad56abb739a2f92547fa9a8636954a90a289cd4fad94017f6"
 
   url "https://github.com/sleeeppy/mochinotch/releases/download/v#{version}/Mochinotch-#{version}.dmg"
   name "Mochinotch"
@@ -9,7 +9,8 @@ cask "mochinotch" do
 
   livecheck do
     url :url
-    strategy :github_latest
+    strategy :github_releases
+    regex(/^(?:mac-)?v?(\d+(?:\.\d+)+)$/i)
   end
 
   auto_updates true
