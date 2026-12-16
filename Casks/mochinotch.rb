@@ -1,8 +1,8 @@
 cask "mochinotch" do
-  version "1.2.0"
-  sha256 "084a3ddf4e2c9edad56abb739a2f92547fa9a8636954a90a289cd4fad94017f6"
+  version "1.2.1"
+  sha256 "95eff899e32f75ff08356140c931396f1210b42573a906f48808af2beae9ddaf"
 
-  url "https://github.com/sleeeppy/mochinotch/releases/download/v#{version}/Mochinotch-#{version}.dmg"
+  url "https://github.com/sleeeppy/mochinotch/releases/download/mac-v#{version}/Mochinotch-#{version}.dmg"
   name "Mochinotch"
   desc "Notch alerts for when AI coding agents need you or finish a task"
   homepage "https://github.com/sleeeppy/mochinotch"
